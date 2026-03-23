@@ -106,10 +106,6 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-# neovim
-export VIM_INSTALL="$HOME/Environments/nvim-linux64"
-export PATH=$VIM_INSTALL/bin:$PATH
-
 # nvm
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
@@ -124,7 +120,7 @@ export MAVEN_HOME="$HOME/Environments/Java/apache-maven-3.9.6"
 export PATH=$MAVEN_HOME/bin:$PATH
 
 # cargo
-. "$HOME/.cargo/env"
+#. "$HOME/.cargo/env"
 
 # dotnet
 export DOTNET_ROOT="/home/duy/Environments/Dotnet/net10/.dotnet"
@@ -157,8 +153,7 @@ export PATH=$GOROOT/bin:$PATH
 export PATH="$HOME/.bun/bin:$PATH"
 
 # Aliases
-alias ll='ls -alF'
-alias cl='clear'
+alias ls='exa -alF'
 
 # Start in dev directory
 if [ "$PWD" = "$HOME" ]; then
@@ -166,7 +161,7 @@ if [ "$PWD" = "$HOME" ]; then
 fi
 
 # eval "$(fzf --zsh)"
-source /usr/share/doc/fzf/examples/key-bindings.zsh
+#source /usr/share/doc/fzf/examples/key-bindings.zsh
 
 export PATH=$PATH:$HOME/.local/bin
 
