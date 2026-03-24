@@ -1,0 +1,81 @@
+@import url('../../.cache/wal/colors-waybar.css');
+
+* {
+    font-size:12px;
+    font-family: "JetBrains Mono";
+}
+
+window#waybar{
+    all:unset;
+}
+
+.modules-left {
+    padding: 0px 10px;
+    margin: 10px 0px 0px 100px;
+    border-radius:10px;
+    background: alpha(@background,.6);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, .6);
+}
+
+.modules-center {
+    padding: 0px 10px;
+    margin: 10px 0px 0px 0px;
+    border-radius:10px;
+    background: alpha(@background,.6);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, .6);
+}
+
+#battery {
+    padding-right: 6px;
+    color:@color8;
+}
+
+#network {
+    padding-right: 16px;
+    padding-left: 8px;
+    color:@color6;
+}
+
+#bluetooth {
+    padding-left: 6px;
+    color:@color5;
+}
+
+#clock {
+    color: @color7;
+}
+
+#workspaces button {
+    background: transparent;
+    box-shadow: none;
+    padding: 0px 10px;
+    color: alpha(@color9,.4);
+    transition: all .2s ease;
+}
+#workspaces button:hover {
+    color:rgba(0,0,0,0);
+    border: none;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, .5);
+    transition: all 1s ease;
+}
+#workspaces button.active {
+    color: @color9;
+    border: none;
+    text-shadow: 0px 0px 2px rgba(0, 0, 0, .5);
+}
+#workspaces button.empty {
+    color: rgba(0,0,0,0);
+    border: none;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, .2);
+}
+#workspaces button.empty:hover {
+    color: rgba(0,0,0,0);
+    border: none;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, .5);
+    transition: all 1s ease;
+}
+#workspaces button.empty.active {
+    color: @color9;
+    border: none;
+    text-shadow: 0px 0px 2px rgba(0, 0, 0, .5);
+}
